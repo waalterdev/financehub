@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+@theme {
+  --color-brand-purple: #8537fd;
+  --color-brand-dark: #09090b;
+  --color-brand-second-purple: #6d28d9;
+  --color-brand-card: #18181b;
+  --color-brand-accent: #a78bfa;
+
+  --color-money-green: #34d399;
+  --color-money-red: #f43f5e;
+
+  --color-brand-glass: rgba(0, 0, 0, 0.2); 
+  --color-brand-separator: rgba(255, 255, 255, 0.1);
+
+  --background-image-purple-gradient: linear-gradient(317deg,rgba(167, 139, 250, 1) 5%, rgba(109, 40, 217, 1) 76%);
+}
